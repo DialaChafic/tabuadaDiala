@@ -1,0 +1,4 @@
+@url = https://friendly-yodel-pj7jv5x9v6xjf6j6v-3000.app.github.dev/
+
+
+GET {{url}}/api/v1?numero=4
